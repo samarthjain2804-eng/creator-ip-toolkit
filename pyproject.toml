@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "creator-ip-toolkit"
+version = "0.1.0"
+description = "Split sheets, sample-clearance checklists and takedown drafts for independent creators"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Samarth Jain" }]
+
+[project.scripts]
+creator-ip-toolkit = "creator_ip_toolkit.cli:main"
+
+[tool.setuptools]
+packages = ["creator_ip_toolkit"]
